@@ -1,7 +1,7 @@
 # 介绍
 
 - [主页](https://github.com/DoctorReid/StarRailAutoProxy/wiki/Home)
-- [使用方式](https://github.com/DoctorReid/StarRailAutoProxy/wiki/%E4%BD%BF%E7%94%A8%E6%96%B9%E5%BC%8F)
+- [锄大地](https://github.com/DoctorReid/StarRailAutoProxy/wiki/%E4%BD%BF%E7%94%A8%E6%96%B9%E5%BC%8F)
 
 # 开发
 
