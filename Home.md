@@ -34,12 +34,11 @@
 在 [Release页面](https://github.com/DoctorReid/StarRailAutoProxy/releases) 下载最新的 ```StarRailAutoProxy-vX.Y.Z.zip```，解压后运行 ```StarRailAutoProxy.exe``` 即可。
 
 ## 1.3.校准
-第一次运行时，需要先[校准]()一次，这样才能有效控制人物转向。
+首次运行脚本时，需要先[校准]()一次，这样才能有效控制人物转向。后续如果修改了```鼠标灵敏度```相关设置，也需要再执行一次。
 
 ## 1.4.功能介绍
 
 - [锄大地](https://github.com/DoctorReid/StarRailAutoProxy/wiki/%E9%94%84%E5%A4%A7%E5%9C%B0) - 线路更新至1.4版本。
-- [校准]() - 第一次运行时，需要先运行初始化。后续如果修改了```鼠标灵敏度```相关设置，也需要再执行一次。
 - [锄地线路录制](https://github.com/DoctorReid/StarRailAutoProxy/wiki/%E9%94%84%E5%9C%B0%E8%B7%AF%E7%BA%BF%E5%BD%95%E5%88%B6) - 开发者使用，目前锄地线路参考自 [米游社](https://www.miyoushe.com/sr/article/41494380)，一般无需改动。
 
 功能运行后，需要结束才能切换到另一个功能使用。
