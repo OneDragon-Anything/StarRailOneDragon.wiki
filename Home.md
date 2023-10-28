@@ -3,7 +3,7 @@
 
 如果喜欢本项目，可送作者一个```Star```~
 
-![锄大地](https://github.com/DoctorReid/StarRailAutoProxy/blob/main/.github/wiki/%E9%94%84%E5%A4%A7%E5%9C%B0.png)
+![锄大地](https://github.com/DoctorReid/StarRailAutoProxy/blob/main/.github/wiki/draw_route.png)
 
 # 0.前置说明
 
