@@ -13,3 +13,11 @@
 
 # 开始后角色只会往前走
 第一次运行前需要[校准](https://github.com/DoctorReid/StarRailAutoProxy/wiki/%E6%A0%A1%E5%87%86)，否则人物无法转向。
+
+# 常见报错
+
+```
+File "basicvimg\cv2_utils.py", line 249, in feature_keypoints_from_np
+TypeError: "NoneType' object is not iterable
+```
+脚本只能放在英文目录下
