@@ -38,6 +38,7 @@
 ## 1.4.功能介绍
 
 - [锄大地](https://github.com/DoctorReid/StarRailAutoProxy/wiki/%E9%94%84%E5%A4%A7%E5%9C%B0) - 线路更新至1.4版本。
+- [日常]
 - [锄地线路录制](https://github.com/DoctorReid/StarRailAutoProxy/wiki/%E9%94%84%E5%9C%B0%E8%B7%AF%E7%BA%BF%E5%BD%95%E5%88%B6) - 开发者使用，目前锄地线路参考自 [米游社](https://www.miyoushe.com/sr/article/41494380)，一般无需改动。
 - [设置](https://github.com/DoctorReid/StarRailAutoProxy/wiki/%E8%AE%BE%E7%BD%AE) - 按需更改你的脚本设置
 
