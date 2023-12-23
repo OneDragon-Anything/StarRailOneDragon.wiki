@@ -1,12 +1,9 @@
----
-encoding: UTF-8
----
 # Honkai Star Rail - Auto Proxy
 崩坏：星穹铁道自动代理器 - 基于图像识别的自动游戏脚本，欢迎使用！ 
 
 如果喜欢本项目，可送作者一个```Star```~
 
-![锄大地](https://github.com/DoctorReid/StarRailAutoProxy/blob/main/.github/wiki/app.png)
+![锄大地](image/app.png)
 
 # 0.前置说明
 
