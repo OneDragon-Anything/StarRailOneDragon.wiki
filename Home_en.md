@@ -3,16 +3,16 @@ Image recognition-based automated game script, please have fun!
 
 If you like this script, you can give me a "Star"~
 
-`Below contents are translated by Chat-GPT`
+__Below contents are translated by Chat-GPT__
 ![锄大地](https://github.com/DoctorReid/StarRailAutoProxy/blob/main/.github/wiki/draw_route.png)
 
 # 0.Disclaimer
 
-- The script only supports resolutions in the `16:9` aspect ratio. It is theoretically compatible with resolutions starting from `1920x1080` and above, as well as very low graphics settings. When the game resolution is lower than the display resolution, please use `windowed` mode. The higher the graphics quality, the lower the probability of script errors.
-- It is recommended to use a `ranged` character as the team leader. Melee characters may occasionally deviate from the planned route and get stuck in obstacles or walls due to displacement during attacks.
-- The current version has been mostly tested in `1920x1080 windowed` mode, so issues may arise. Your feedback and testing are welcome.
-- If the script fails to switch to the game window automatically or if there is no activity in the game, try running the script with `administrator` privileges.
-- he directory where the script is located must be entirely in `English` and should not contain any Chinese or other languages.
+- The script only supports resolutions in the __16:9__ aspect ratio. It is theoretically compatible with resolutions starting from __1920x1080__ and above, as well as very low graphics settings. When the game resolution is lower than the display resolution, please use __windowed__ mode. The higher the graphics quality, the lower the probability of script errors.
+- It is recommended to use a __ranged__ character as the team leader. Melee characters may occasionally deviate from the planned route and get stuck in obstacles or walls due to displacement during attacks.
+- The current version has been mostly tested in __1920x1080 windowed__ mode, so issues may arise. Your feedback and testing are welcome.
+- If the script fails to switch to the game window automatically or if there is no activity in the game, try running the script with __administrator__ privileges.
+- he directory where the script is located must be entirely in __English__ and should not contain any Chinese or other languages.
 
 # 1.Usage
 
@@ -20,9 +20,9 @@ If you like this script, you can give me a "Star"~
 Clone the repository or download the source code to your local machine and run it.
 
 ### Installing Dependencies
-Run `install.bat` to set up the environment. The script will create a `.env` folder in the project directory, automatically download Python 3.11, and create the corresponding virtual environment.
+Run __install.bat__ to set up the environment. The script will create a __.env__ folder in the project directory, automatically download Python 3.11, and create the corresponding virtual environment.
 
-If you prefer to use your own Python environment, you can modify the `local_python` variable in the `run.bat` script.
+If you prefer to use your own Python environment, you can modify the __local_python__ variable in the `run.bat` script.
 
 ### Running the Script
 Simply run `run.bat` to start the script.
