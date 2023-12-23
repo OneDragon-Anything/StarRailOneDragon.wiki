@@ -38,7 +38,7 @@ When running the script for the first time, you need to [Calibrate](https://gith
 
 ## 1.5.Feature Overview
 - [World Patrol](https://github.com/DoctorReid/StarRailAutoProxy/wiki/%E5%8A%9F%E8%83%BD_%E9%94%84%E5%A4%A7%E5%9C%B0) - The route has been updated to version 1.4.
-- [World Patrol Recording](https://github.com/DoctorReid/StarRailAutoProxy/wiki/%E9%94%84%E5%9C%B0%E8%B7%AF%E7%BA%BF%E5%BD%95%E5%88%B6) - For developer use, the current star rail route is referenced from [Mihoyo Forum](https://www.miyoushe.com/sr/article/41494380) and generally does not require modification.
+- [World Patrol Recording](https://github.com/DoctorReid/StarRailAutoProxy/wiki/%E5%8A%9F%E8%83%BD_%E9%94%84%E5%9C%B0%E8%B7%AF%E7%BA%BF%E5%BD%95%E5%88%B6) - For developer use, the current star rail route is referenced from [Mihoyo Forum](https://www.miyoushe.com/sr/article/41494380) and generally does not require modification.
 - [Settings](https://github.com/DoctorReid/StarRailAutoProxy/wiki/%E8%AE%BE%E7%BD%AE) - Modify your script settings as needed.
 
 After running a feature, you need to stop it before switching to another feature.

@@ -6,7 +6,7 @@
 - [一条龙](https://github.com/DoctorReid/StarRailAutoProxy/wiki/%E5%8A%9F%E8%83%BD_%E4%B8%80%E6%9D%A1%E9%BE%99)
 - [校准](https://github.com/DoctorReid/StarRailAutoProxy/wiki/%E5%8A%9F%E8%83%BD_%E6%A0%A1%E5%87%86)
 - [设置](https://github.com/DoctorReid/StarRailAutoProxy/wiki/%E8%AE%BE%E7%BD%AE)
-- [锄地线路录制](https://github.com/DoctorReid/StarRailAutoProxy/wiki/%E9%94%84%E5%9C%B0%E8%B7%AF%E7%BA%BF%E5%BD%95%E5%88%B6)
+- [锄地线路录制](https://github.com/DoctorReid/StarRailAutoProxy/wiki/%E5%8A%9F%E8%83%BD_%E9%94%84%E5%9C%B0%E8%B7%AF%E7%BA%BF%E5%BD%95%E5%88%B6)
 - [常见Q&A](https://github.com/DoctorReid/StarRailAutoProxy/wiki/%E5%B8%B8%E8%A7%81Q&A)
 
 # 开发
