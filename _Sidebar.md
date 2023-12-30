@@ -12,6 +12,3 @@
 # 开发
 - [小地图定位](https://github.com/DoctorReid/StarRailAutoProxy/wiki/%E5%B0%8F%E5%9C%B0%E5%9B%BE%E5%AE%9A%E4%BD%8D%E6%96%B9%E5%BC%8F)
 - [文本识别](https://github.com/DoctorReid/StarRailAutoProxy/wiki/%E5%BC%80%E5%8F%91_%E6%96%87%E6%9C%AC%E8%AF%86%E5%88%AB)
-
-# 日志
-- [为什么写这个脚本](https://github.com/DoctorReid/StarRailAutoProxy/wiki/%E6%97%A5%E5%BF%97_20231030_%E4%B8%BA%E4%BB%80%E4%B9%88%E5%86%99%E8%BF%99%E4%B8%AA%E8%84%9A%E6%9C%AC)
