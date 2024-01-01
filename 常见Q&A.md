@@ -16,6 +16,20 @@
 
 # 常见报错
 
+## Error Code From Windows: 5
+
+![需管理员启动](image/error_no_admin.png)
+
+请使用 __管理员__ 权限启动脚本
+
+## Invalid \escape
+
+![UTF编码错误](image/error_utf_8.png)
+
+参考 [本链接](https://blog.csdn.net/qq_37151416/article/details/110951127) 设置系统默认的编码格式。
+
+## feature_keypoints_from_np
+
 File "basicvimg\cv2_utils.py", line 249, in feature_keypoints_from_np
 TypeError: "NoneType' object is not iterable
 
