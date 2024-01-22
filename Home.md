@@ -12,7 +12,12 @@
 下载目前有两种途径
 
 1. 如果你不懂代码或者不想接触源码，请到 [Release页面](https://github.com/DoctorReid/StarRailAutoProxy/releases) 下载最新的 __StarRailAutoProxy-vX.Y.Z.zip__，解压后运行 __StarRailAutoProxy.exe__ 即可。
-   1.  如果你的网速下载很慢，可以使用 [gh-proxy](https://mirror.ghproxy.com/) 加速下载，将zip下载的url复制进去即可。
+   1. 如果你无法访问Github，可以更换[Host](https://raw.hellogithub.com/hosts)，推荐 [SwitchHosts](https://github.com/oldj/SwitchHosts) 工具管理 hosts
+      - Hosts 类型: Remote
+      - Hosts 标题: 随意
+      - URL: `https://raw.hellogithub.com/hosts`
+      - 自动刷新: 最好选 1 小时
+   2. 如果你的网速下载很慢，可以使用 [gh-proxy](https://mirror.ghproxy.com/) 加速下载，将zip下载的url复制进去即可。
 2. 如果你懂代码，想使用源码运行，可以 `git clone` 或下载 `source code` 到本地后运行。
    1. 安装依赖 - 运行 __install.bat__ 进行安装环境。脚本会在项目根目录下创建 __.env__ 文件夹，自动下载python 3.11和创建对应虚拟环境。***安装过程需要梯子，请自行解决。***
    2. 运行脚本 - 运行 __run.bat__ 即可。如果你想使用自己的python环境，可以修改 __run.bat__ 脚本中的local_python变量。
@@ -57,9 +62,10 @@ __使用前请先认真阅读以下内容__
 脚本目前支持的完整功能如下，部分需要设置后才能使用，请认真阅读后再开启其它功能。
 
 - [锄大地](https://github.com/DoctorReid/StarRailAutoProxy/wiki/%E5%8A%9F%E8%83%BD_%E9%94%84%E5%A4%A7%E5%9C%B0) - 线路更新至<font color="red">1.6</font>版本。
-- [日常](https://github.com/DoctorReid/StarRailAutoProxy/wiki/%E5%8A%9F%E8%83%BD_%E6%97%A5%E5%B8%B8) - 支持清体力、委托、历战回响、忘却之庭等日常
+- [日常](https://github.com/DoctorReid/StarRailAutoProxy/wiki/%E5%8A%9F%E8%83%BD_%E6%97%A5%E5%B8%B8) - 支持清体力、委托、历战回响、忘却之庭等日常。
+- [模拟宇宙](./功能_模拟宇宙.md) - 目前只支持第八宇宙。
 - [一条龙](https://github.com/DoctorReid/StarRailAutoProxy/wiki/%E5%8A%9F%E8%83%BD_%E4%B8%80%E6%9D%A1%E9%BE%99) - 按一定顺序执行锄大地、日常，直接完成你的每日游戏目标。
-- [设置](https://github.com/DoctorReid/StarRailAutoProxy/wiki/%E8%AE%BE%E7%BD%AE) - 按需更改你的脚本设置
+- [设置](https://github.com/DoctorReid/StarRailAutoProxy/wiki/%E8%AE%BE%E7%BD%AE) - 按需更改你的脚本设置。
 
 功能运行后，需要结束才能切换到另一个功能使用。
 
