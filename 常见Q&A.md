@@ -29,8 +29,8 @@
 
 ## 脚本报错 feature_keypoints_from_np
 
-File "basicvimg\cv2_utils.py", line 249, in feature_keypoints_from_np
-TypeError: "NoneType" object is not iterable
+in feature_keypoints_from_np
+TypeError: NoneType object is not iterable
 
 脚本只能放在 __英文__ 目录下
 
