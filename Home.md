@@ -62,7 +62,7 @@ __使用前请先认真阅读以下内容__
 脚本目前支持的完整功能如下，部分需要设置后才能使用，请认真阅读后再开启其它功能。
 
 - [锄大地](https://github.com/DoctorReid/StarRailAutoProxy/wiki/%E5%8A%9F%E8%83%BD_%E9%94%84%E5%A4%A7%E5%9C%B0) - 线路更新至<font color="red">1.6</font>版本。
-- [日常](https://github.com/DoctorReid/StarRailAutoProxy/wiki/%E5%8A%9F%E8%83%BD_%E6%97%A5%E5%B8%B8) - 支持清体力、委托、历战回响、忘却之庭等日常。
+- [日常](https://github.com/DoctorReid/StarRailAutoProxy/wiki/%E5%8A%9F%E8%83%BD_%E6%97%A5%E5%B8%B8) - 支持清体力、委托、历战回响、逐光捡金等日常。
 - [模拟宇宙](./功能_模拟宇宙.md) - 目前只支持第八宇宙。
 - [一条龙](https://github.com/DoctorReid/StarRailAutoProxy/wiki/%E5%8A%9F%E8%83%BD_%E4%B8%80%E6%9D%A1%E9%BE%99) - 按一定顺序执行锄大地、日常，直接完成你的每日游戏目标。
 - [设置](https://github.com/DoctorReid/StarRailAutoProxy/wiki/%E8%AE%BE%E7%BD%AE) - 按需更改你的脚本设置。
