@@ -1,5 +1,5 @@
 # 介绍
-- [主页](https://github.com/DoctorReid/StarRailAutoProxy/wiki/Home) | [Home](https://github.com/DoctorReid/StarRailAutoProxy/wiki/Home_en)
+- [主页](Home.md) | [Home](https://github.com/DoctorReid/StarRailAutoProxy/wiki/Home_en)
 - [锄大地](https://github.com/DoctorReid/StarRailAutoProxy/wiki/%E5%8A%9F%E8%83%BD_%E9%94%84%E5%A4%A7%E5%9C%B0)
 - [日常](https://github.com/DoctorReid/StarRailAutoProxy/wiki/%E5%8A%9F%E8%83%BD_%E6%97%A5%E5%B8%B8)
 - [逐光捡金](https://github.com/DoctorReid/StarRailAutoProxy/wiki/%E5%8A%9F%E8%83%BD_%E9%80%90%E5%85%89%E6%8D%A1%E9%87%91)
