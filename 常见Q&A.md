@@ -41,3 +41,7 @@ TypeError: NoneType object is not iterable
 ## 选择传送点后 不会点击传送按钮
 
 全屏模式 + 未激活windows情况下，未激活水印会刚好覆盖到传送按钮的文本，导致识别失败。激活系统可解决。
+
+## libpaddle: 动态链接库(DLL)初始化例程失败
+
+这是文字识别PaddleOCR库的坑，是机器的CPU刚好无法支持脚本，目前没法解决，只能选择使用其他脚本。
