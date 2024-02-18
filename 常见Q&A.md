@@ -13,7 +13,7 @@
 尝试使用 __管理员__ 权限运行脚本。
 
 ## 开始后角色只会往前走
-第一次运行前需要[校准](https://github.com/DoctorReid/StarRailAutoProxy/wiki/%E5%8A%9F%E8%83%BD_%E6%A0%A1%E5%87%86)，否则人物无法转向。
+第一次运行前需要[校准](功能_校准.md)，否则人物无法转向。
 
 ## 脚本报错 Error Code From Windows: 5
 
