@@ -45,3 +45,7 @@ TypeError: NoneType object is not iterable
 ## libpaddle: 动态链接库(DLL)初始化例程失败
 
 这是文字识别PaddleOCR库的坑，是机器的CPU刚好无法支持脚本，目前没法解决，只能选择使用其他脚本。
+
+## 反复打开菜单无其他动作
+
+观察窗口模式左上角是否白色间隙，有的话尝试关闭显卡的HDR功能。
