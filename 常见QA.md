@@ -27,6 +27,8 @@
 
 ## 脚本报错 feature_keypoints_from_np
 
+![不能有中文路径](./image/chinese_path.png)
+
 in feature_keypoints_from_np
 TypeError: NoneType object is not iterable
 
