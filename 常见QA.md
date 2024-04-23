@@ -52,7 +52,11 @@ TypeError: NoneType object is not iterable
 
 ## libpaddle: 动态链接库(DLL)初始化例程失败
 
-这是文字识别PaddleOCR库的坑，是机器的CPU刚好无法支持脚本，目前没法解决，只能选择使用其他脚本。
+这是文字识别PaddleOCR库的坑，依赖模块Paddle需要CPU支持AVX指令集。
+
+有可能是因为主板把AVX/AVX2功能关了，可以尝试到主板设置里把AVX/AVX2相关功能开启。
+
+依然无法解决的话，建议使用其它脚本。
 
 ## 反复打开菜单无其他动作
 
