@@ -42,8 +42,6 @@ TypeError: NoneType object is not iterable
 
 脚本的完整目录都只能是 __英文__ ，完整目录是指从盘符（例如 C:\）开始的整个目录。
 
-例如 D:\Users\xxx\StarRailOneDragon
-
 如果你不确定自己的目录是否包含中文，可以在文件夹的地址栏上单击看到。
 
 ## 一直在大地图上滑动无法选中传送点
