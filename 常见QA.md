@@ -59,7 +59,3 @@ TypeError: NoneType object is not iterable
 有可能是因为主板把AVX/AVX2功能关了，可以尝试到主板设置里把AVX/AVX2相关功能开启。
 
 依然无法解决的话，建议使用其它脚本。
-
-## 反复打开菜单无其他动作
-
-观察窗口模式左上角是否白色间隙，有的话尝试关闭HDR功能。
