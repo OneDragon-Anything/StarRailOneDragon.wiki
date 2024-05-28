@@ -96,8 +96,8 @@ __注意，提问前请自行查看wiki或文档，自行尝试后再提问。__
 
 如果喜欢本项目，可以为作者的边牧赞助一点狗粮~
 
-![支付宝](./image/sponsor.png)
+![赞助](./image/sponsor.png)
 
 （趁机宣传我的边牧~）
 
-![边牧](./image/my_dog.jpg)
+![边牧](./image/my_dog.png)
