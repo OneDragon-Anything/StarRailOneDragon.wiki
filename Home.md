@@ -96,6 +96,8 @@ __注意，提问前请自行查看wiki或文档，自行尝试后再提问。__
 
 如果喜欢本项目，可以为作者的边牧赞助一点狗粮~
 
+感谢 [小伙伴们的支持](https://github.com/DoctorReid/OneDragon-Thanks)
+
 ![赞助](./image/sponsor.png)
 
 （趁机宣传我的边牧~）
